@@ -1,0 +1,1812 @@
+[
+  {
+    "name": "Spaghetti Bolognese",
+    "categories": [
+      "All Recipes"
+    ],
+    "preparationTime": "20 min",
+    "difficulty": "medium",
+    "ingredients": [
+      "1 onion",
+      "1 garlic clove",
+      "150 g carrots",
+      "500 g minced meat",
+      "0.5 tsp salt",
+      "0.5 tsp pepper",
+      "200 ml vegetable stock",
+      "70 g tomato paste",
+      "1 tsp oregano",
+      "400 g tomatoes",
+      "30 ml ketchup",
+      "500 g spaghetti"
+    ],
+    "preparationSteps": [
+      "Finely chop the onion and garlic. Peel and dice the carrots.",
+      "Heat some oil in a large pan and fry the minced meat until browned and crumbly.",
+      "Add the onion, garlic and carrots and fry for 5 minutes.",
+      "Add salt, pepper, oregano and tomato paste and mix well.",
+      "Add the vegetable stock and tomatoes and simmer for 15 minutes.",
+      "Stir in the ketchup and adjust the seasoning.",
+      "Meanwhile, cook the spaghetti al dente in boiling salted water.",
+      "Drain the spaghetti and serve with the Bolognese sauce."
+    ],
+    "nutrients": {
+      "calories": 450,
+      "proteins": 25,
+      "carbs": 50,
+      "fats": 15
+    },
+    "image": "images/recipes/SpaghettiBolognese.jpeg"
+  },
+  {
+    "name": "Tomato Soup",
+    "categories": [
+      "All Recipes",
+      "Vegan",
+      "Vegetarian"
+    ],
+    "preparationTime": "20 min",
+    "difficulty": "medium",
+    "ingredients": [
+      "1000 g tomatoes",
+      "2 onions",
+      "3 garlic cloves",
+      "750 ml vegetable stock",
+      "0.5 tsp salt",
+      "0.5 tsp pepper",
+      "0.5 tsp herb salt",
+      "0.5 tsp thyme",
+      "45 g tomato paste",
+      "10 g parsley"
+    ],
+    "preparationSteps": [
+      "Wash the tomatoes and cut them into large pieces.",
+      "Peel and finely chop the onions and garlic.",
+      "Heat some oil in a large pot and sauté the onions and garlic until translucent.",
+      "Add the tomatoes, vegetable stock, salt, pepper, herb salt, thyme and tomato paste.",
+      "Bring to a boil and simmer for 15 minutes.",
+      "Blend the soup until smooth using a hand blender.",
+      "Garnish with fresh parsley and serve hot."
+    ],
+    "nutrients": {
+      "calories": 120,
+      "proteins": 3,
+      "carbs": 15,
+      "fats": 5
+    },
+    "image": "images/recipes/Tomatensuppe.jpeg"
+  },
+  {
+    "name": "Mashed Potatoes",
+    "categories": [
+      "All Recipes",
+      "Vegetarian"
+    ],
+    "preparationTime": "35 min",
+    "difficulty": "easy",
+    "ingredients": [
+      "1000 g potatoes",
+      "120 g butter",
+      "120 ml milk",
+      "0.5 tsp salt",
+      "0.5 tsp pepper",
+      "1 sprig rosemary"
+    ],
+    "preparationSteps": [
+      "Peel the potatoes and cut them into large pieces.",
+      "Bring the potatoes to a boil in salted water and cook for 20 minutes until tender.",
+      "Drain the potatoes and transfer them to a bowl.",
+      "Heat the butter and milk in a small saucepan until the butter melts.",
+      "Add the hot butter and milk mixture to the potatoes.",
+      "Mash with a potato masher or food processor until creamy.",
+      "Season with salt, pepper and fresh rosemary and serve."
+    ],
+    "nutrients": {
+      "calories": 250,
+      "proteins": 5,
+      "carbs": 35,
+      "fats": 10
+    },
+    "image": "images/recipes/Kartoffelpüree.jpeg"
+  },
+  {
+    "name": "Chocolate Muffins",
+    "categories": [
+      "All Recipes",
+      "Vegetarian",
+      "Dessert"
+    ],
+    "preparationTime": "15 min",
+    "difficulty": "easy",
+    "ingredients": [
+      "250 g flour",
+      "150 g sugar",
+      "30 g cocoa powder",
+      "10 g baking powder",
+      "0.5 tsp baking soda",
+      "150 g chocolate chips",
+      "250 ml milk",
+      "90 ml oil",
+      "1 egg"
+    ],
+    "preparationSteps": [
+      "Preheat the oven to 180°C and line a muffin tin with paper cases.",
+      "Mix flour, sugar, cocoa powder, baking powder and baking soda in a large bowl.",
+      "Whisk milk, oil and the egg in a separate bowl.",
+      "Add the wet ingredients to the dry ingredients and mix into a smooth batter.",
+      "Fold in the chocolate chips.",
+      "Divide the batter evenly among the muffin cases.",
+      "Bake for 20–25 minutes until risen and a toothpick comes out clean.",
+      "Leave to cool and serve."
+    ],
+    "nutrients": {
+      "calories": 200,
+      "proteins": 4,
+      "carbs": 30,
+      "fats": 8
+    },
+    "image": "images/recipes/SchokoladenMuffins.jpeg"
+  },
+  {
+    "name": "Guacamole",
+    "categories": [
+      "All Recipes",
+      "Vegetarian"
+    ],
+    "preparationTime": "10 min",
+    "difficulty": "easy",
+    "ingredients": [
+      "2 avocados",
+      "50 g tomatoes",
+      "1 lemon",
+      "2 garlic cloves",
+      "30 g yogurt",
+      "0.5 tsp salt",
+      "0.5 tsp pepper"
+    ],
+    "preparationSteps": [
+      "Halve the avocados, remove the pits and scoop out the flesh.",
+      "Place the avocado flesh in a bowl and mash it with a fork.",
+      "Wash and deseed the tomatoes, then dice them.",
+      "Peel and finely chop the garlic.",
+      "Squeeze the lemon and add the juice to the avocado.",
+      "Add tomatoes, garlic, yogurt, salt and pepper.",
+      "Mix well and adjust the seasoning.",
+      "Serve the guacamole with fresh bread or tortilla chips."
+    ],
+    "nutrients": {
+      "calories": 150,
+      "proteins": 2,
+      "carbs": 8,
+      "fats": 12
+    },
+    "image": "images/recipes/Guacamole.jpeg"
+  },
+  {
+    "name": "German Bread Dumplings",
+    "categories": [
+      "All Recipes",
+      "Vegetarian"
+    ],
+    "preparationTime": "20 min",
+    "difficulty": "medium",
+    "ingredients": [
+      "6 bread rolls",
+      "10 g parsley",
+      "10 g butter",
+      "1 onion",
+      "250 ml milk",
+      "3 eggs",
+      "0.5 tsp salt",
+      "0.5 tsp pepper"
+    ],
+    "preparationSteps": [
+      "Dice the bread rolls and place them in a large bowl.",
+      "Heat the milk, pour it over the bread cubes and soak for 10 minutes.",
+      "Peel and finely chop the onion.",
+      "Heat butter in a pan and sauté the onion until translucent.",
+      "Wash and chop the parsley and add it to the bread.",
+      "Add the sautéed onion, eggs, salt and pepper and mix well.",
+      "Shape the mixture into evenly sized dumplings.",
+      "Bring a large pot of salted water to a boil and simmer the dumplings for 15–20 minutes.",
+      "Lift out with a slotted spoon and serve."
+    ],
+    "nutrients": {
+      "calories": 250,
+      "proteins": 8,
+      "carbs": 35,
+      "fats": 10
+    },
+    "image": "images/recipes/SemmelKnödel.jpeg"
+  },
+  {
+    "name": "Leftover Vegetable Skillet",
+    "categories": [
+      "All Recipes",
+      "Vegetarian"
+    ],
+    "preparationTime": "30 min",
+    "difficulty": "easy",
+    "ingredients": [
+      "150 g bell peppers",
+      "150 g tomatoes",
+      "90 g zucchini",
+      "500 g mushrooms",
+      "250 ml cream",
+      "2 onions",
+      "1 tsp paprika powder",
+      "0.5 tsp salt",
+      "0.5 tsp pepper",
+      "3 garlic cloves"
+    ],
+    "preparationSteps": [
+      "Wash the bell peppers, tomatoes and zucchini and cut into bite-sized pieces.",
+      "Clean and halve or quarter the mushrooms.",
+      "Peel and finely chop the onions and garlic.",
+      "Heat some oil in a large pan and sauté the onions and garlic until translucent.",
+      "Add the bell peppers, zucchini and mushrooms and fry for 10 minutes.",
+      "Add the tomatoes and cream and mix well.",
+      "Season with paprika powder, salt and pepper.",
+      "Simmer for a further 5–10 minutes until the vegetables are tender.",
+      "Serve hot, for example with rice or pasta."
+    ],
+    "nutrients": {
+      "calories": 180,
+      "proteins": 6,
+      "carbs": 15,
+      "fats": 10
+    },
+    "image": "images/recipes/GemüseRestePfanne.jpeg"
+  },
+  {
+    "name": "Bruschetta",
+    "categories": [
+      "All Recipes",
+      "Vegan",
+      "Vegetarian"
+    ],
+    "preparationTime": "35 min",
+    "difficulty": "easy",
+    "ingredients": [
+      "1000 g tomatoes",
+      "3 onions",
+      "4 garlic cloves",
+      "0.5 tsp salt",
+      "0.5 tsp pepper",
+      "1 ciabatta",
+      "10 g basil",
+      "100 g mozzarella"
+    ],
+    "preparationSteps": [
+      "Wash the tomatoes, remove the stems and dice them.",
+      "Peel and finely chop the onions and garlic.",
+      "Mix tomatoes, onions, garlic, salt, pepper and chopped basil in a bowl.",
+      "Slice the ciabatta and toast in the oven at 200°C for 5–7 minutes until golden brown.",
+      "Top the toasted ciabatta slices with the tomato mixture.",
+      "Optional: cut the mozzarella into small pieces and place on top.",
+      "Serve immediately while the bread is still crisp."
+    ],
+    "nutrients": {
+      "calories": 250,
+      "proteins": 8,
+      "carbs": 30,
+      "fats": 8
+    },
+    "image": "images/recipes/Bruschetta.jpeg"
+  },
+  {
+    "name": "Burgers",
+    "categories": [
+      "All Recipes"
+    ],
+    "preparationTime": "45 min",
+    "difficulty": "easy",
+    "ingredients": [
+      "1 onion",
+      "600 g minced meat",
+      "0.5 tsp salt",
+      "0.5 tsp pepper",
+      "30 ml oil",
+      "4 slices cheese",
+      "90 g iceberg lettuce",
+      "70 g tomatoes",
+      "20 ml tomato ketchup",
+      "4 burger buns"
+    ],
+    "preparationSteps": [
+      "Peel and finely chop the onion and mix with the minced meat.",
+      "Season with salt and pepper and shape into patties.",
+      "Heat oil in a pan and cook the patties on both sides until cooked through.",
+      "Halve the burger buns and warm them briefly in the oven.",
+      "Spread ketchup on the bottom halves of the buns.",
+      "Top each with a patty, a slice of cheese, tomato slices and iceberg lettuce.",
+      "Add the top halves of the buns and serve."
+    ],
+    "nutrients": {
+      "calories": 350,
+      "proteins": 18,
+      "carbs": 25,
+      "fats": 20
+    },
+    "image": "images/recipes/Burger.jpeg"
+  },
+  {
+    "name": "Carrot and Pumpkin Soup",
+    "categories": [
+      "All Recipes",
+      "Vegetarian"
+    ],
+    "preparationTime": "30 min",
+    "difficulty": "easy",
+    "ingredients": [
+      "1 pumpkin",
+      "500 g carrots",
+      "1000 ml vegetable stock",
+      "2 onions",
+      "30 ml oil",
+      "0.5 tsp salt",
+      "0.5 tsp pepper",
+      "200 g sour cream"
+    ],
+    "preparationSteps": [
+      "Peel the pumpkin and carrots and cut into small pieces.",
+      "Finely chop the onions and fry in a pot with oil.",
+      "Add the pumpkin and carrots and fry briefly.",
+      "Add the vegetable stock and bring to a boil.",
+      "Simmer over medium heat until the vegetables are tender.",
+      "Blend with a hand blender and season with salt and pepper.",
+      "Serve with a dollop of sour cream."
+    ],
+    "nutrients": {
+      "calories": 180,
+      "proteins": 4,
+      "carbs": 18,
+      "fats": 7
+    },
+    "image": "images/recipes/MöhrenKürbisSuppe.jpeg"
+  },
+  {
+    "name": "Smoked Salmon Flammkuchen",
+    "categories": [
+      "All Recipes"
+    ],
+    "preparationTime": "20 min",
+    "difficulty": "medium",
+    "ingredients": [
+      "400 g flour",
+      "1 packet dry yeast",
+      "60 ml oil",
+      "140 g arugula",
+      "400 g cocktail tomatoes",
+      "400 g cream cheese",
+      "50 g horseradish",
+      "2 lemons",
+      "0.5 tsp salt",
+      "0.5 tsp pepper",
+      "400 g smoked salmon"
+    ],
+    "preparationSteps": [
+      "Knead flour, dry yeast, oil and a pinch of salt into a dough.",
+      "Roll out the dough and place it on a baking tray.",
+      "Mix cream cheese with horseradish and spread over the dough.",
+      "Halve the cocktail tomatoes and distribute over the flatbread.",
+      "Bake at 200°C for about 15 minutes.",
+      "Garnish with smoked salmon, fresh arugula and lemon slices.",
+      "Serve immediately."
+    ],
+    "nutrients": {
+      "calories": 400,
+      "proteins": 20,
+      "carbs": 30,
+      "fats": 15
+    },
+    "image": "images/recipes/FlammkuchenMitRäucherlachs.jpeg"
+  },
+  {
+    "name": "Vegetarian Potato Goulash",
+    "categories": [
+      "All Recipes",
+      "Vegan",
+      "Vegetarian"
+    ],
+    "preparationTime": "15 min",
+    "difficulty": "medium",
+    "ingredients": [
+      "4 onions",
+      "2 garlic cloves",
+      "1200 g potatoes",
+      "150 g bell peppers",
+      "30 ml oil",
+      "60 g tomato paste",
+      "1000 ml vegetable stock",
+      "0.5 tsp salt",
+      "0.5 tsp pepper",
+      "4 tsp paprika powder",
+      "10 g parsley"
+    ],
+    "preparationSteps": [
+      "Peel and finely chop the onions and garlic.",
+      "Peel and dice the potatoes and chop the bell peppers.",
+      "Heat oil in a large pot and fry the onions and garlic.",
+      "Add tomato paste and briefly toast it.",
+      "Add potatoes, bell peppers and vegetable stock and season with salt, pepper and paprika powder.",
+      "Simmer over medium heat for around 20 minutes until the potatoes are tender.",
+      "Garnish with chopped parsley and serve."
+    ],
+    "nutrients": {
+      "calories": 250,
+      "proteins": 5,
+      "carbs": 50,
+      "fats": 5
+    },
+    "image": "images/recipes/VegetarischerKartoffelgulasch.jpeg"
+  },
+  {
+    "name": "Coconut Lentil Stew",
+    "categories": [
+      "All Recipes",
+      "Vegan",
+      "Vegetarian"
+    ],
+    "preparationTime": "20 min",
+    "difficulty": "medium",
+    "ingredients": [
+      "200 g carrots",
+      "2 garlic cloves",
+      "20 g ginger",
+      "0.5 tsp chili powder",
+      "30 ml oil",
+      "1000 ml vegetable stock",
+      "1.5 tsp curry powder",
+      "250 g brown lentils",
+      "10 g cilantro",
+      "200 g cherry tomatoes",
+      "1 lime",
+      "400 ml coconut milk",
+      "0.5 tsp salt",
+      "0.5 tsp pepper"
+    ],
+    "preparationSteps": [
+      "Peel and dice the carrots, and finely chop the garlic and ginger.",
+      "Heat oil in a large pot and fry the carrots, garlic and ginger.",
+      "Add curry powder and chili powder and toast briefly.",
+      "Add lentils and vegetable stock and simmer for 15 minutes.",
+      "Halve the cherry tomatoes and add to the stew with coconut milk.",
+      "Season with salt, pepper and lime juice.",
+      "Garnish with fresh cilantro and serve."
+    ],
+    "nutrients": {
+      "calories": 300,
+      "proteins": 10,
+      "carbs": 40,
+      "fats": 10
+    },
+    "image": "images/recipes/KokosLinsenEintopf.jpeg"
+  },
+  {
+    "name": "Brussels Sprout Risotto",
+    "categories": [
+      "All Recipes",
+      "Vegan",
+      "Vegetarian"
+    ],
+    "preparationTime": "10 min",
+    "difficulty": "medium",
+    "ingredients": [
+      "500 g Brussels sprouts",
+      "30 ml oil",
+      "0.5 tsp salt",
+      "0.5 tsp pepper",
+      "1 tsp paprika powder",
+      "1000 ml vegetable stock",
+      "1 onion",
+      "300 g risotto rice",
+      "200 ml white wine",
+      "1 lemon",
+      "200 ml soy cooking cream"
+    ],
+    "preparationSteps": [
+      "Trim and halve the Brussels sprouts and toss with oil, salt, pepper and paprika powder.",
+      "Fry in a pan and set aside.",
+      "Finely chop the onion and sauté in a pot with oil.",
+      "Add the risotto rice and toast briefly.",
+      "Deglaze with white wine and gradually add the vegetable stock while stirring.",
+      "Grate the lemon zest and add to the risotto with the soy cream.",
+      "Fold in the Brussels sprouts and serve."
+    ],
+    "nutrients": {
+      "calories": 280,
+      "proteins": 7,
+      "carbs": 45,
+      "fats": 8
+    },
+    "image": "images/recipes/RisottoMitRosenkohl.jpeg"
+  },
+  {
+    "name": "Vegan Apple Cake",
+    "categories": [
+      "All Recipes",
+      "Vegan",
+      "Vegetarian",
+      "Dessert"
+    ],
+    "preparationTime": "30 min",
+    "difficulty": "medium",
+    "ingredients": [
+      "120 g cane sugar",
+      "150 g applesauce",
+      "150 ml soy milk",
+      "100 g ground almonds",
+      "300 g flour",
+      "10 g baking powder",
+      "1 tsp cinnamon",
+      "300 g apples",
+      "30 ml oil"
+    ],
+    "preparationSteps": [
+      "Mix cane sugar, applesauce, soy milk and oil in a bowl.",
+      "Combine flour, baking powder, almonds and cinnamon and add to the wet ingredients.",
+      "Peel and chop the apples and fold into the mixture.",
+      "Pour the batter into a greased baking tin and smooth the top.",
+      "Bake in a preheated oven at 180°C for about 40 minutes.",
+      "Leave to cool and dust with powdered sugar if desired."
+    ],
+    "nutrients": {
+      "calories": 250,
+      "proteins": 5,
+      "carbs": 35,
+      "fats": 8
+    },
+    "image": "images/recipes/VeganerApfelkuchen.jpeg"
+  },
+  {
+    "name": "Turkish Çiğ Köfte",
+    "categories": [
+      "All Recipes",
+      "Vegan",
+      "Vegetarian",
+      "International"
+    ],
+    "preparationTime": "120 min",
+    "difficulty": "hard",
+    "ingredients": [
+      "500 g fine bulgur",
+      "500 ml water",
+      "50 g spring onions",
+      "50 g tomatoes",
+      "50 g walnuts",
+      "15 g mint",
+      "10 g parsley",
+      "500 g iceberg lettuce",
+      "300 g tomato paste",
+      "30 ml oil",
+      "1 tsp curry powder",
+      "1 tsp paprika powder",
+      "0.5 tsp salt",
+      "0.5 tsp pepper",
+      "1 tsp chili flakes",
+      "1 tsp cumin"
+    ],
+    "preparationSteps": [
+      "Pour hot water over the bulgur and let it swell for 10 minutes.",
+      "Add tomato paste, oil and spices and knead thoroughly until smooth.",
+      "Finely chop the spring onions, tomatoes, walnuts, mint and parsley and mix into the bulgur.",
+      "Shape into small elongated patties.",
+      "Serve with iceberg lettuce and garnish with lemon if desired."
+    ],
+    "nutrients": {
+      "calories": 250,
+      "proteins": 6,
+      "carbs": 40,
+      "fats": 10
+    },
+    "image": "images/recipes/CigKöfte.jpeg"
+  },
+  {
+    "name": "Pelmeni – Russian Dumplings",
+    "categories": [
+      "All Recipes",
+      "International"
+    ],
+    "preparationTime": "60 min",
+    "difficulty": "medium",
+    "ingredients": [
+      "400 g flour",
+      "2 eggs",
+      "0.5 tsp salt",
+      "0.5 tsp pepper",
+      "1 onion",
+      "300 g minced meat",
+      "15 g dill",
+      "50 g sour cream"
+    ],
+    "preparationSteps": [
+      "Knead flour, eggs, salt and water into a smooth dough and rest for 30 minutes.",
+      "Finely chop the onion and mix with minced meat, salt, pepper and dill.",
+      "Roll out the dough thinly and cut out circles.",
+      "Place a teaspoon of filling in the center and press the edges together.",
+      "Cook the pelmeni in simmering salted water for 5–7 minutes until cooked through.",
+      "Serve with sour cream."
+    ],
+    "nutrients": {
+      "calories": 320,
+      "proteins": 15,
+      "carbs": 40,
+      "fats": 10
+    },
+    "image": "images/recipes/Pelmeni.jpeg"
+  },
+  {
+    "name": "Afghan Bolani",
+    "categories": [
+      "All Recipes",
+      "Vegetarian",
+      "International"
+    ],
+    "preparationTime": "60 min",
+    "difficulty": "easy",
+    "ingredients": [
+      "200 g flour",
+      "88 ml water",
+      "1.5 tsp salt",
+      "70 g potatoes",
+      "100 g spring onions",
+      "55 g cilantro",
+      "0.5 tsp pepper",
+      "150 g yogurt",
+      "1 garlic clove",
+      "0.5 tsp dried dill",
+      "0.25 tsp dried coriander",
+      "30 ml oil"
+    ],
+    "preparationSteps": [
+      "Knead flour, water and salt into a supple dough and rest for 30 minutes.",
+      "Cook, peel and mash the potatoes.",
+      "Mix the spring onions, cilantro and spices into the potato mixture.",
+      "Divide the dough into portions, roll it out thinly and spread with the filling.",
+      "Fold over and fry in a pan with oil until golden brown.",
+      "Serve with yogurt dip."
+    ],
+    "nutrients": {
+      "calories": 200,
+      "proteins": 5,
+      "carbs": 30,
+      "fats": 8
+    },
+    "image": "images/recipes/Bolani.jpeg"
+  },
+  {
+    "name": "Albanian Fli",
+    "categories": [
+      "All Recipes",
+      "Vegetarian",
+      "International"
+    ],
+    "preparationTime": "180 min",
+    "difficulty": "hard",
+    "ingredients": [
+      "60 g butter",
+      "500 g flour",
+      "0.5 tsp salt",
+      "200 ml cream",
+      "150 g sour cream",
+      "100 g yogurt"
+    ],
+    "preparationSteps": [
+      "Mix flour, salt and water into a thin batter.",
+      "Grease a pan with butter, pour in a thin layer of batter and cook until golden brown.",
+      "Mix cream, sour cream and yogurt.",
+      "Spread a layer of this mixture over the cooked batter.",
+      "Repeat until all the batter is used.",
+      "Bake the fli at 180°C for about 20 minutes and serve warm."
+    ],
+    "nutrients": {
+      "calories": 350,
+      "proteins": 10,
+      "carbs": 50,
+      "fats": 12
+    },
+    "image": "images/recipes/Fli.jpeg"
+  },
+  {
+    "name": "Mămăligă – Romanian Cornmeal Porridge",
+    "categories": [
+      "All Recipes",
+      "Vegetarian",
+      "International"
+    ],
+    "preparationTime": "5 min",
+    "difficulty": "medium",
+    "ingredients": [
+      "500 ml water",
+      "500 ml milk",
+      "50 g butter",
+      "0.5 tsp salt",
+      "0.5 tsp pepper",
+      "250 g cornmeal",
+      "80 g sheep's cheese"
+    ],
+    "preparationSteps": [
+      "Bring water and milk to a boil in a pot.",
+      "Add butter, salt and pepper.",
+      "Slowly sprinkle in the cornmeal while stirring continuously to prevent lumps.",
+      "Simmer over low heat until thickened.",
+      "Transfer to a bowl and sprinkle with grated sheep's cheese.",
+      "Serve warm."
+    ],
+    "nutrients": {
+      "calories": 280,
+      "proteins": 9,
+      "carbs": 35,
+      "fats": 10
+    },
+    "image": "images/recipes/Mamaliga.jpeg"
+  },
+  {
+    "name": "Spanish Paella",
+    "categories": [
+      "All Recipes",
+      "International"
+    ],
+    "preparationTime": "30 min",
+    "difficulty": "easy",
+    "ingredients": [
+      "1 garlic clove",
+      "1 onion",
+      "30 ml oil",
+      "1 pinch saffron",
+      "300 g short-grain rice",
+      "100 ml white wine",
+      "1000 ml vegetable stock",
+      "1 bay leaf",
+      "80 g red bell peppers",
+      "80 g yellow bell peppers",
+      "60 g zucchini",
+      "500 g mussels",
+      "100 g peas",
+      "0.5 tsp salt",
+      "0.5 tsp pepper"
+    ],
+    "preparationSteps": [
+      "Finely chop the onion and garlic and dice the bell peppers and zucchini.",
+      "Heat oil in a large pan and fry the onion and garlic.",
+      "Add rice and deglaze with white wine.",
+      "Add vegetable stock, saffron, bay leaf and spices and simmer for 10 minutes.",
+      "Add bell peppers, zucchini, peas and mussels and simmer for another 10 minutes.",
+      "Serve hot."
+    ],
+    "nutrients": {
+      "calories": 350,
+      "proteins": 20,
+      "carbs": 40,
+      "fats": 10
+    },
+    "image": "images/recipes/Paella.jpeg"
+  },
+  {
+    "name": "Mug Cake",
+    "categories": [
+      "All Recipes",
+      "Vegetarian",
+      "Dessert"
+    ],
+    "preparationTime": "5 min",
+    "difficulty": "easy",
+    "ingredients": [
+      "8 tbsp flour",
+      "8 tbsp sugar",
+      "4 tbsp cocoa powder",
+      "4 eggs",
+      "90 ml milk",
+      "90 ml oil",
+      "60 g milk chocolate"
+    ],
+    "preparationSteps": [
+      "Mix flour, sugar, cocoa powder, milk, oil and eggs in a large mug.",
+      "Break the chocolate into small pieces and stir into the batter.",
+      "Place the mug in the microwave and cook at 800 watts for 2–3 minutes.",
+      "Allow to cool briefly and enjoy."
+    ],
+    "nutrients": {
+      "calories": 450,
+      "proteins": 8,
+      "carbs": 60,
+      "fats": 20
+    },
+    "image": "images/recipes/Tassenkuchen.jpeg"
+  },
+  {
+    "name": "Mandarin Cheesecake",
+    "categories": [
+      "All Recipes",
+      "Vegetarian",
+      "Dessert"
+    ],
+    "preparationTime": "30 min",
+    "difficulty": "medium",
+    "ingredients": [
+      "170 g flour",
+      "40 g powdered sugar",
+      "130 g butter",
+      "3 eggs",
+      "500 g quark",
+      "200 g sour cream",
+      "100 g sugar",
+      "1 packet vanilla sugar",
+      "1 can mandarins"
+    ],
+    "preparationSteps": [
+      "Knead flour, powdered sugar and butter into shortcrust pastry, place in a springform tin and press down.",
+      "Mix quark, sour cream, sugar, vanilla sugar and eggs into a smooth filling.",
+      "Drain the mandarins and fold into the quark mixture.",
+      "Pour over the pastry and bake at 180°C for approximately 50 minutes.",
+      "Allow to cool and enjoy."
+    ],
+    "nutrients": {
+      "calories": 320,
+      "proteins": 12,
+      "carbs": 30,
+      "fats": 15
+    },
+    "image": "images/recipes/KäsekuchenMitMandarinen.jpeg"
+  },
+  {
+    "name": "Layered Grape Dessert",
+    "categories": [
+      "All Recipes",
+      "Vegetarian",
+      "Dessert"
+    ],
+    "preparationTime": "30 min",
+    "difficulty": "medium",
+    "ingredients": [
+      "400 g grapes",
+      "150 g chocolate cookies",
+      "100 ml cream",
+      "125 g mascarpone",
+      "125 g quark",
+      "40 g sugar",
+      "0.5 vanilla pod"
+    ],
+    "preparationSteps": [
+      "Crumble the cookies and place them in glasses.",
+      "Whip the cream until stiff, then fold in mascarpone, quark, sugar and vanilla seeds.",
+      "Alternate layers of the cream mixture and grapes in the glasses.",
+      "Chill for one hour and serve."
+    ],
+    "nutrients": {
+      "calories": 300,
+      "proteins": 5,
+      "carbs": 25,
+      "fats": 15
+    },
+    "image": "images/recipes/SchichtdessertMitWeintrauben.jpeg"
+  },
+  {
+    "name": "Pistachio Tiramisu",
+    "categories": [
+      "All Recipes",
+      "Vegetarian",
+      "Dessert"
+    ],
+    "preparationTime": "30 min",
+    "difficulty": "easy",
+    "ingredients": [
+      "100 g pistachio cream",
+      "250 g mascarpone",
+      "25 g sugar",
+      "0.5 tsp rose water",
+      "150 g ladyfingers",
+      "25 g pistachios"
+    ],
+    "preparationSteps": [
+      "Mix mascarpone, pistachio cream, sugar and rose water until smooth.",
+      "Arrange ladyfingers in a dish and spread the mascarpone cream over them.",
+      "Repeat until the ingredients are used up.",
+      "Garnish with chopped pistachios and refrigerate."
+    ],
+    "nutrients": {
+      "calories": 400,
+      "proteins": 6,
+      "carbs": 40,
+      "fats": 20
+    },
+    "image": "images/recipes/PistazienTiramisu.jpeg"
+  },
+  {
+    "name": "Minced Meat Cannelloni",
+    "categories": [
+      "All Recipes"
+    ],
+    "preparationTime": "20 min",
+    "difficulty": "medium",
+    "ingredients": [
+      "1 onion",
+      "2 garlic cloves",
+      "35 g basil",
+      "70 g Parmesan",
+      "15 ml oil",
+      "750 g minced meat",
+      "700 g tomato passata",
+      "0.5 tsp salt",
+      "0.5 tsp pepper",
+      "15 g sugar",
+      "25 g butter",
+      "15 g flour",
+      "300 ml milk",
+      "70 g cream cheese",
+      "250 g cannelloni"
+    ],
+    "preparationSteps": [
+      "Fry minced meat, onion and garlic in oil.",
+      "Add passata, salt, pepper and sugar and simmer for 10 minutes.",
+      "For the béchamel, melt butter, stir in flour, gradually add milk and simmer.",
+      "Stir cream cheese into the sauce.",
+      "Fill cannelloni with the meat mixture, arrange in a baking dish, cover with sauce and sprinkle with Parmesan.",
+      "Bake at 180°C for about 25 minutes."
+    ],
+    "nutrients": {
+      "calories": 500,
+      "proteins": 25,
+      "carbs": 35,
+      "fats": 20
+    },
+    "image": "images/recipes/CanneloniMitHack.jpeg"
+  },
+  {
+    "name": "Duck Breast with Caramelized Sauerkraut",
+    "categories": [
+      "All Recipes"
+    ],
+    "preparationTime": "35 min",
+    "difficulty": "medium",
+    "ingredients": [
+      "750 g potatoes",
+      "350 g celeriac",
+      "0.5 tsp salt",
+      "0.5 tsp pepper",
+      "150 g shallots",
+      "75 g sugar",
+      "850 g sauerkraut",
+      "500 g duck breast",
+      "30 ml oil",
+      "25 g butter",
+      "200 ml milk",
+      "40 g honey"
+    ],
+    "preparationSteps": [
+      "Peel and dice the potatoes and celeriac and cook in salted water.",
+      "Finely chop the shallots, sauté in butter, add sugar and caramelize.",
+      "Add sauerkraut and stir thoroughly.",
+      "Season duck breast with salt and pepper and fry in oil until golden brown and safely cooked through.",
+      "Add milk to the potatoes and celeriac and mash.",
+      "Drizzle honey over the duck breast and serve with sauerkraut and mash."
+    ],
+    "nutrients": {
+      "calories": 650,
+      "proteins": 40,
+      "carbs": 60,
+      "fats": 25
+    },
+    "image": "images/recipes/Entenbrust.jpeg"
+  },
+  {
+    "name": "Chili con Carne",
+    "categories": [
+      "All Recipes"
+    ],
+    "preparationTime": "30 min",
+    "difficulty": "medium",
+    "ingredients": [
+      "2 onions",
+      "2 garlic cloves",
+      "1 can kidney beans",
+      "1 can corn",
+      "15 ml oil",
+      "500 g minced meat",
+      "30 g tomato paste",
+      "400 g tomatoes",
+      "200 ml vegetable stock",
+      "35 g parsley",
+      "0.5 tsp salt",
+      "0.5 tsp pepper",
+      "0.5 tsp cumin",
+      "10 g sugar",
+      "1 tsp Tabasco",
+      "150 g sour cream"
+    ],
+    "preparationSteps": [
+      "Finely chop onions and garlic and fry in oil.",
+      "Add minced meat and fry until crumbly.",
+      "Add tomato paste, tomatoes and stock and simmer for 10 minutes.",
+      "Drain beans and corn and add them to the pot.",
+      "Season with salt, pepper, cumin, sugar and Tabasco.",
+      "Serve with chopped parsley and a dollop of sour cream."
+    ],
+    "nutrients": {
+      "calories": 500,
+      "proteins": 35,
+      "carbs": 30,
+      "fats": 20
+    },
+    "image": "images/recipes/ChiliConCarne.jpeg"
+  },
+  {
+    "name": "Chicken Wraps",
+    "categories": [
+      "All Recipes"
+    ],
+    "preparationTime": "30 min",
+    "difficulty": "medium",
+    "ingredients": [
+      "200 g carrots",
+      "1 romaine lettuce heart",
+      "320 g chicken breast",
+      "15 ml oil",
+      "0.5 tsp salt",
+      "0.5 tsp pepper",
+      "1 tsp paprika powder",
+      "120 g yogurt",
+      "1 tsp curry powder",
+      "1 lemon",
+      "4 tortillas"
+    ],
+    "preparationSteps": [
+      "Grate the carrots and wash the lettuce leaves.",
+      "Cut chicken breast into strips and marinate with oil, salt, pepper and paprika powder.",
+      "Fry the chicken in a pan until cooked through.",
+      "Mix yogurt with curry powder and lemon juice.",
+      "Spread the tortillas with yogurt sauce and top with carrots, lettuce and chicken.",
+      "Roll up the wraps and serve."
+    ],
+    "nutrients": {
+      "calories": 400,
+      "proteins": 30,
+      "carbs": 25,
+      "fats": 15
+    },
+    "image": "images/recipes/HähnchenWraps.jpeg"
+  },
+  {
+    "name": "Lasagne",
+    "categories": [
+      "All Recipes"
+    ],
+    "preparationTime": "30 min",
+    "difficulty": "medium",
+    "ingredients": [
+      "3 onions",
+      "2 cloves",
+      "1 bay leaf",
+      "600 ml milk",
+      "1 garlic clove",
+      "30 ml oil",
+      "500 g minced meat",
+      "125 ml red wine",
+      "800 g tomatoes",
+      "0.5 tsp salt",
+      "0.5 tsp pepper",
+      "1 tsp dried oregano",
+      "60 g butter",
+      "60 g flour",
+      "250 g mozzarella",
+      "50 g Parmesan",
+      "12 sheets lasagne"
+    ],
+    "preparationSteps": [
+      "Fry the minced meat with onions and garlic.",
+      "Add tomatoes, red wine, cloves, bay leaf and oregano and simmer.",
+      "Melt butter, stir in flour, add milk and prepare a béchamel sauce.",
+      "Layer lasagne sheets, meat sauce and béchamel in a baking dish.",
+      "Sprinkle with mozzarella and Parmesan.",
+      "Bake at 180°C for about 40 minutes."
+    ],
+    "nutrients": {
+      "calories": 600,
+      "proteins": 35,
+      "carbs": 40,
+      "fats": 25
+    },
+    "image": "images/recipes/Lasagne.jpeg"
+  },
+  {
+    "name": "Vegetable and Feta Omelette",
+    "categories": [
+      "All Recipes",
+      "Vegetarian"
+    ],
+    "preparationTime": "15 min",
+    "difficulty": "easy",
+    "ingredients": [
+      "8 eggs",
+      "100 ml milk",
+      "0.5 tsp salt",
+      "0.5 tsp pepper",
+      "200 g cherry tomatoes",
+      "90 g zucchini",
+      "70 g eggplant",
+      "2 garlic cloves",
+      "100 g black olives",
+      "30 ml oil",
+      "200 g feta"
+    ],
+    "preparationSteps": [
+      "Whisk eggs, milk, salt and pepper in a bowl.",
+      "Halve the cherry tomatoes and dice zucchini and eggplant.",
+      "Peel and finely chop the garlic.",
+      "Heat oil in a pan and fry garlic, zucchini and eggplant.",
+      "Add cherry tomatoes and olives and fry briefly.",
+      "Remove the vegetable mixture and set it aside.",
+      "Heat some oil in the same pan and pour in the egg mixture.",
+      "When the omelette is almost set, place the vegetables and crumbled feta on one half.",
+      "Fold the omelette and serve."
+    ],
+    "nutrients": {
+      "calories": 350,
+      "proteins": 20,
+      "carbs": 10,
+      "fats": 25
+    },
+    "image": "images/recipes/OmelettMitGF.jpeg"
+  },
+  {
+    "name": "Smoothie Bowl",
+    "categories": [
+      "All Recipes",
+      "Vegan",
+      "Vegetarian",
+      "Dessert"
+    ],
+    "preparationTime": "10 min",
+    "difficulty": "easy",
+    "ingredients": [
+      "45 g apples",
+      "50 g bananas",
+      "50 g spinach leaves",
+      "60 g rolled oats",
+      "150 ml coconut milk",
+      "50 g kiwis",
+      "40 g chia seeds",
+      "125 g blueberries",
+      "40 g sliced almonds"
+    ],
+    "preparationSteps": [
+      "Blend apple, bananas, spinach leaves and coconut milk until smooth.",
+      "Transfer the mixture to a bowl.",
+      "Peel and slice the kiwis.",
+      "Arrange rolled oats, chia seeds, blueberries, kiwis and sliced almonds over the smoothie.",
+      "Serve immediately."
+    ],
+    "nutrients": {
+      "calories": 300,
+      "proteins": 8,
+      "carbs": 40,
+      "fats": 12
+    },
+    "image": "images/recipes/SmoothieBowl.jpeg"
+  },
+  {
+    "name": "Quinoa Porridge",
+    "categories": [
+      "All Recipes",
+      "Vegetarian"
+    ],
+    "preparationTime": "10 min",
+    "difficulty": "easy",
+    "ingredients": [
+      "500 ml milk",
+      "250 g quinoa",
+      "5 g cinnamon",
+      "40 g honey",
+      "50 g bananas",
+      "200 g mixed berries"
+    ],
+    "preparationSteps": [
+      "Heat milk in a pot.",
+      "Add quinoa and simmer for 10 minutes until the liquid is absorbed.",
+      "Stir in cinnamon and honey.",
+      "Slice the bananas.",
+      "Spoon porridge into bowls and garnish with bananas and mixed berries.",
+      "Serve immediately."
+    ],
+    "nutrients": {
+      "calories": 280,
+      "proteins": 10,
+      "carbs": 45,
+      "fats": 6
+    },
+    "image": "images/recipes/QuinoaPorridge.jpeg"
+  },
+  {
+    "name": "Chili sin Carne",
+    "categories": [
+      "All Recipes",
+      "Vegetarian"
+    ],
+    "preparationTime": "35 min",
+    "difficulty": "medium",
+    "ingredients": [
+      "400 g kidney beans",
+      "400 g corn",
+      "400 g tomatoes",
+      "80 g bell peppers",
+      "1 onion",
+      "2 garlic cloves",
+      "15 ml oil",
+      "1 tsp cumin",
+      "1 tsp paprika powder",
+      "1 tsp chili flakes",
+      "0.5 tsp salt",
+      "0.5 tsp pepper"
+    ],
+    "preparationSteps": [
+      "Peel and finely chop the onion and garlic.",
+      "Wash and dice the bell peppers.",
+      "Heat oil in a large pot and fry onion, garlic and bell peppers.",
+      "Add tomatoes, kidney beans and corn.",
+      "Add cumin, paprika powder, chili flakes, salt and pepper.",
+      "Mix well and simmer for 20 minutes.",
+      "Serve hot, for example with rice or tortilla chips."
+    ],
+    "nutrients": {
+      "calories": 220,
+      "proteins": 9,
+      "carbs": 35,
+      "fats": 5
+    },
+    "image": "images/recipes/ChiliSinCarne.jpeg"
+  },
+  {
+    "name": "Carbonara",
+    "categories": [
+      "All Recipes",
+      "International"
+    ],
+    "preparationTime": "20 min",
+    "difficulty": "easy",
+    "ingredients": [
+      "400 g spaghetti",
+      "150 g bacon",
+      "2 eggs",
+      "100 ml cream",
+      "50 g Parmesan",
+      "1 garlic clove",
+      "15 ml oil",
+      "0.5 tsp salt",
+      "0.5 tsp pepper"
+    ],
+    "preparationSteps": [
+      "Cook spaghetti al dente in boiling salted water.",
+      "Cut bacon into small strips.",
+      "Peel and finely chop the garlic.",
+      "Heat oil in a pan and fry bacon with garlic.",
+      "Whisk eggs and cream in a bowl.",
+      "Drain the spaghetti and add to the pan with the bacon.",
+      "Add the egg and cream mixture and mix well.",
+      "Season with salt and pepper and sprinkle with Parmesan.",
+      "Serve immediately."
+    ],
+    "nutrients": {
+      "calories": 450,
+      "proteins": 18,
+      "carbs": 50,
+      "fats": 20
+    },
+    "image": "images/recipes/Carbonara.jpeg"
+  },
+  {
+    "name": "Vegetable and Tofu Stir-Fry",
+    "categories": [
+      "All Recipes",
+      "Vegetarian"
+    ],
+    "preparationTime": "40 min",
+    "difficulty": "medium",
+    "ingredients": [
+      "300 g tofu",
+      "85 g broccoli",
+      "60 g carrots",
+      "40 g bell peppers",
+      "35 g zucchini",
+      "50 g spring onions",
+      "45 ml soy sauce",
+      "30 ml sesame oil",
+      "10 g ginger",
+      "2 garlic cloves",
+      "10 g honey",
+      "200 g rice"
+    ],
+    "preparationSteps": [
+      "Cook the rice according to the package instructions.",
+      "Dice the tofu and fry in a pan with sesame oil.",
+      "Cut broccoli, carrots, bell peppers and zucchini into bite-sized pieces.",
+      "Peel and finely chop ginger and garlic.",
+      "Heat sesame oil in a large pan and fry the ginger, garlic and vegetables.",
+      "Add tofu, soy sauce and honey and mix well.",
+      "Serve with rice."
+    ],
+    "nutrients": {
+      "calories": 300,
+      "proteins": 15,
+      "carbs": 35,
+      "fats": 10
+    },
+    "image": "images/recipes/Stir-FryGemüseTofu.jpeg"
+  },
+  {
+    "name": "Nachos with Cheese Sauce",
+    "categories": [
+      "All Recipes",
+      "Vegetarian"
+    ],
+    "preparationTime": "10 min",
+    "difficulty": "medium",
+    "ingredients": [
+      "150 g tortilla chips",
+      "100 g cheese",
+      "50 ml milk",
+      "5 g butter"
+    ],
+    "preparationSteps": [
+      "Grate the cheese and heat in a saucepan with milk and butter.",
+      "Melt while stirring continuously until a smooth cheese sauce forms.",
+      "Arrange tortilla chips on a plate and serve with the warm cheese sauce."
+    ],
+    "nutrients": {
+      "calories": 350,
+      "proteins": 8,
+      "carbs": 25,
+      "fats": 22
+    },
+    "image": "images/recipes/NachosKäsesauce.jpeg"
+  },
+  {
+    "name": "Tiramisu",
+    "categories": [
+      "All Recipes",
+      "International",
+      "Vegetarian",
+      "Dessert"
+    ],
+    "preparationTime": "30 min",
+    "difficulty": "medium",
+    "ingredients": [
+      "250 g mascarpone",
+      "200 ml cream",
+      "2 eggs",
+      "100 g sugar",
+      "200 ml espresso",
+      "200 g ladyfingers",
+      "30 ml amaretto",
+      "10 g cocoa powder"
+    ],
+    "preparationSteps": [
+      "Whip the cream until stiff and set aside.",
+      "Beat egg yolks with sugar until creamy, add mascarpone and mix. Use pasteurized eggs for this uncooked dessert.",
+      "Fold the whipped cream into the mascarpone mixture.",
+      "Mix espresso and amaretto and briefly dip the ladyfingers in it.",
+      "Alternate layers of ladyfingers and cream in a dish.",
+      "Dust with cocoa powder and refrigerate for at least 2 hours."
+    ],
+    "nutrients": {
+      "calories": 450,
+      "proteins": 6,
+      "carbs": 40,
+      "fats": 30
+    },
+    "image": "images/recipes/Tiramisu.jpeg"
+  },
+  {
+    "name": "Pad Thai",
+    "categories": [
+      "All Recipes",
+      "International"
+    ],
+    "preparationTime": "50 min",
+    "difficulty": "medium",
+    "ingredients": [
+      "200 g rice noodles",
+      "2 eggs",
+      "200 g shrimp",
+      "40 g carrots",
+      "50 g bean sprouts",
+      "50 g peanuts",
+      "45 ml soy sauce",
+      "30 ml tamarind paste"
+    ],
+    "preparationSteps": [
+      "Soak the rice noodles according to the package instructions and drain.",
+      "Beat the eggs and scramble in a pan.",
+      "Add shrimp and carrots and fry until the shrimp are cooked.",
+      "Add noodles, bean sprouts, soy sauce and tamarind paste and toss well.",
+      "Sprinkle with chopped peanuts and serve."
+    ],
+    "nutrients": {
+      "calories": 480,
+      "proteins": 25,
+      "carbs": 50,
+      "fats": 15
+    },
+    "image": "images/recipes/PadThai.jpeg"
+  },
+  {
+    "name": "Bibimbap",
+    "categories": [
+      "All Recipes",
+      "Vegetarian"
+    ],
+    "preparationTime": "50 min",
+    "difficulty": "medium",
+    "ingredients": [
+      "400 g rice",
+      "300 g tofu",
+      "50 g zucchini",
+      "40 g carrots",
+      "200 g spinach",
+      "200 g mushrooms",
+      "4 eggs",
+      "2 garlic cloves",
+      "60 ml soy sauce",
+      "30 ml sesame oil",
+      "15 g sugar",
+      "30 g gochujang",
+      "10 g sesame seeds",
+      "50 g spring onions"
+    ],
+    "preparationSteps": [
+      "Cook the rice and keep warm.",
+      "Chop the vegetables and fry them separately in sesame oil.",
+      "Dice the tofu and fry until crisp.",
+      "Mix gochujang with soy sauce, sugar and a little water to make a sauce.",
+      "Fry the eggs.",
+      "Place rice in a bowl and arrange vegetables, tofu and a fried egg on top.",
+      "Finish with gochujang sauce and sesame seeds."
+    ],
+    "nutrients": {
+      "calories": 550,
+      "proteins": 20,
+      "carbs": 65,
+      "fats": 15
+    },
+    "image": "images/recipes/Bibimbap.jpeg"
+  },
+  {
+    "name": "Mediterranean Vegetable Lasagne",
+    "categories": [
+      "All Recipes",
+      "Vegetarian"
+    ],
+    "preparationTime": "35 min",
+    "difficulty": "medium",
+    "ingredients": [
+      "200 g lasagne sheets",
+      "45 g zucchini",
+      "50 g eggplant",
+      "50 g bell peppers",
+      "200 g tomato passata",
+      "100 g mozzarella"
+    ],
+    "preparationSteps": [
+      "Dice the vegetables and fry in a pan.",
+      "Mix with tomato passata and season with salt and pepper.",
+      "Alternate layers of lasagne sheets, vegetables and mozzarella in a baking dish.",
+      "Bake at 180°C for approximately 25 minutes.",
+      "Serve hot."
+    ],
+    "nutrients": {
+      "calories": 400,
+      "proteins": 15,
+      "carbs": 50,
+      "fats": 15
+    },
+    "image": "images/recipes/MediterraneGemüselasagne.jpeg"
+  },
+  {
+    "name": "Maultaschen (Swabian Dumplings)",
+    "categories": [
+      "All Recipes"
+    ],
+    "preparationTime": "40 min",
+    "difficulty": "medium",
+    "ingredients": [
+      "300 g flour",
+      "3 eggs",
+      "300 g minced meat",
+      "200 g spinach",
+      "1 onion",
+      "1 bread roll",
+      "0.5 tsp salt",
+      "0.5 tsp pepper",
+      "1000 ml vegetable stock"
+    ],
+    "preparationSteps": [
+      "Knead flour, eggs and a pinch of salt into a smooth dough.",
+      "Dice the onion and fry it with minced meat and spinach in a pan.",
+      "Season with salt and pepper and let cool.",
+      "Roll out the dough thinly and fill with the meat and spinach mixture.",
+      "Fold the dough over and shape into dumplings.",
+      "Let them simmer in hot vegetable stock for about 15 minutes."
+    ],
+    "nutrients": {
+      "calories": 320,
+      "proteins": 15,
+      "carbs": 35,
+      "fats": 10
+    },
+    "image": "images/recipes/Maultaschen.jpeg"
+  },
+  {
+    "name": "Chicken Wings",
+    "categories": [
+      "All Recipes"
+    ],
+    "preparationTime": "20 min",
+    "difficulty": "medium",
+    "ingredients": [
+      "1000 g chicken wings",
+      "30 ml BBQ sauce",
+      "1 tsp paprika powder",
+      "1 tsp garlic powder",
+      "15 ml oil",
+      "0.5 tsp salt",
+      "0.5 tsp pepper"
+    ],
+    "preparationSteps": [
+      "Season the chicken wings with paprika powder, garlic powder, salt and pepper.",
+      "Heat oil in a pan and fry the wings until crisp.",
+      "Add BBQ sauce and glaze the wings.",
+      "Bake at 200°C for about 10 minutes, until cooked through."
+    ],
+    "nutrients": {
+      "calories": 450,
+      "proteins": 30,
+      "carbs": 5,
+      "fats": 35
+    },
+    "image": "images/recipes/ChickenWings.jpeg"
+  },
+  {
+    "name": "Swabian Cheese Spaetzle",
+    "categories": [
+      "All Recipes"
+    ],
+    "preparationTime": "35 min",
+    "difficulty": "medium",
+    "ingredients": [
+      "400 g flour",
+      "4 eggs",
+      "100 ml water",
+      "300 g cheese",
+      "1 onion",
+      "30 g butter",
+      "0.5 tsp salt",
+      "0.5 tsp pepper"
+    ],
+    "preparationSteps": [
+      "Mix flour, eggs, water and a pinch of salt into a smooth batter.",
+      "Press the batter through a spaetzle press into boiling water and cook the spaetzle.",
+      "Fry the onion in butter until golden brown.",
+      "Layer spaetzle and cheese in a baking dish and bake at 180°C.",
+      "Serve with fried onions."
+    ],
+    "nutrients": {
+      "calories": 400,
+      "proteins": 20,
+      "carbs": 45,
+      "fats": 15
+    },
+    "image": "images/recipes/SchwäbischeKäsespätzle.jpeg"
+  },
+  {
+    "name": "Tapas Platter",
+    "categories": [
+      "All Recipes",
+      "International"
+    ],
+    "preparationTime": "30 min",
+    "difficulty": "medium",
+    "ingredients": [
+      "100 g Serrano ham",
+      "100 g chorizo",
+      "100 g Manchego",
+      "200 g green olives",
+      "200 g pickled bell peppers",
+      "200 g potatoes",
+      "100 g dates",
+      "100 g bacon",
+      "1 baguette",
+      "30 ml oil",
+      "1 garlic clove"
+    ],
+    "preparationSteps": [
+      "Cook the potatoes and slice them.",
+      "Wrap dates in bacon and fry.",
+      "Slice the baguette and brush with garlic oil.",
+      "Arrange Serrano ham, chorizo, Manchego, olives and peppers on a plate.",
+      "Serve everything together."
+    ],
+    "nutrients": {
+      "calories": 600,
+      "proteins": 25,
+      "carbs": 40,
+      "fats": 35
+    },
+    "image": "images/recipes/Tapas-Platte.jpeg"
+  },
+  {
+    "name": "Pesto alla Genovese",
+    "categories": [
+      "All Recipes",
+      "International",
+      "Vegetarian"
+    ],
+    "preparationTime": "20 min",
+    "difficulty": "medium",
+    "ingredients": [
+      "50 g basil",
+      "50 g pine nuts",
+      "50 g Parmesan",
+      "2 garlic cloves",
+      "100 ml oil",
+      "0.5 tsp salt",
+      "0.5 tsp pepper"
+    ],
+    "preparationSteps": [
+      "Place basil, pine nuts, garlic and Parmesan in a blender.",
+      "Add oil and blend to a smooth paste.",
+      "Season with salt and pepper.",
+      "Serve directly with pasta."
+    ],
+    "nutrients": {
+      "calories": 250,
+      "proteins": 8,
+      "carbs": 3,
+      "fats": 23
+    },
+    "image": "images/recipes/PestoGenovese.jpeg"
+  },
+  {
+    "name": "Banana Bread",
+    "categories": [
+      "All Recipes",
+      "Vegetarian",
+      "Dessert",
+      "Vegan"
+    ],
+    "preparationTime": "40 min",
+    "difficulty": "medium",
+    "ingredients": [
+      "150 g bananas",
+      "200 g flour",
+      "100 g sugar",
+      "50 ml oil",
+      "15 g baking powder",
+      "1 tsp cinnamon",
+      "200 g walnuts"
+    ],
+    "preparationSteps": [
+      "Preheat the oven to 180°C.",
+      "Mash the bananas in a bowl.",
+      "Add flour, sugar, oil, baking powder and cinnamon and mix well.",
+      "Roughly chop the walnuts and fold them into the batter.",
+      "Pour the batter into a greased loaf tin.",
+      "Bake in the preheated oven for 30–35 minutes until a toothpick comes out clean.",
+      "Allow to cool and cut into slices."
+    ],
+    "nutrients": {
+      "calories": 250,
+      "proteins": 5,
+      "carbs": 35,
+      "fats": 10
+    },
+    "image": "images/recipes/Bananenbrot.jpeg"
+  },
+  {
+    "name": "Stale Bread Dumplings",
+    "categories": [
+      "All Recipes",
+      "Vegetarian"
+    ],
+    "preparationTime": "20 min",
+    "difficulty": "medium",
+    "ingredients": [
+      "300 g bread",
+      "200 ml milk",
+      "2 eggs",
+      "1 onion",
+      "30 g butter",
+      "15 g parsley",
+      "0.5 tsp salt",
+      "0.5 tsp pepper"
+    ],
+    "preparationSteps": [
+      "Cut the bread into small cubes and put them in a bowl.",
+      "Heat the milk and pour it over the bread cubes. Let soak for 10 minutes.",
+      "Peel and finely chop the onion.",
+      "Heat butter in a pan and sauté the onion until translucent.",
+      "Wash and chop the parsley and add it to the bread cubes.",
+      "Add the sautéed onion, eggs, salt and pepper and mix well.",
+      "Shape the mixture into evenly sized dumplings.",
+      "Bring a large pot of salted water to a boil and simmer the dumplings for 15–20 minutes.",
+      "Lift out with a slotted spoon and serve."
+    ],
+    "nutrients": {
+      "calories": 200,
+      "proteins": 8,
+      "carbs": 25,
+      "fats": 7
+    },
+    "image": "images/recipes/BrotknödelBrot.jpeg"
+  },
+  {
+    "name": "Turkish Pasta",
+    "categories": [
+      "All Recipes",
+      "International"
+    ],
+    "preparationTime": "30 min",
+    "difficulty": "medium",
+    "ingredients": [
+      "400 g pasta",
+      "30 ml oil",
+      "3 garlic cloves",
+      "200 g yogurt",
+      "0.5 tsp salt",
+      "0.5 tsp pepper",
+      "1 tsp chili flakes",
+      "1 tsp paprika powder",
+      "30 g butter",
+      "15 g parsley",
+      "200 g minced meat"
+    ],
+    "preparationSteps": [
+      "Cook pasta al dente in boiling salted water.",
+      "Heat oil in a pan and fry the minced meat.",
+      "Peel and finely chop the garlic, then add to the meat.",
+      "Add chili flakes, paprika powder, salt and pepper and mix well.",
+      "Melt butter in a small pan and briefly fry the parsley.",
+      "Combine the cooked pasta with the minced meat.",
+      "Top with yogurt and garnish with the parsley butter.",
+      "Serve immediately."
+    ],
+    "nutrients": {
+      "calories": 400,
+      "proteins": 20,
+      "carbs": 45,
+      "fats": 15
+    },
+    "image": "images/recipes/TürkischePasta.jpeg"
+  },
+  {
+    "name": "French Toast",
+    "categories": [
+      "All Recipes",
+      "Vegetarian",
+      "Dessert"
+    ],
+    "preparationTime": "10 min",
+    "difficulty": "medium",
+    "ingredients": [
+      "2 eggs",
+      "50 ml milk",
+      "40 g sugar",
+      "1 tsp cinnamon",
+      "8 slices sandwich bread",
+      "80 g margarine",
+      "100 g raspberries"
+    ],
+    "preparationSteps": [
+      "Whisk eggs, milk, sugar and cinnamon in a bowl.",
+      "Dip the slices of bread into the egg mixture until well coated.",
+      "Heat margarine in a pan and fry the soaked bread slices on both sides until golden brown.",
+      "Garnish the French toast with raspberries and serve."
+    ],
+    "nutrients": {
+      "calories": 300,
+      "proteins": 8,
+      "carbs": 40,
+      "fats": 12
+    },
+    "image": "images/recipes/FrenchToasts.jpeg"
+  }
+]
